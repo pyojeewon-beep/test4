@@ -1,0 +1,35 @@
+import random
+
+music_db = {
+    "힙합": [
+        "Sik-K - party",
+        "ASH ISLAND - Melody",
+        "Kid Milli - WHY DO FUCKBOIS HANG OUT ON THE NET"
+    ],
+    "발라드": [
+        "성시경 - 희재",
+        "아이유 - 밤편지",
+        "폴킴 - 모든 날, 모든 순간"
+    ],
+    "록": [
+        "YB - 나는 나비",
+        "NELL - 기억을 걷는 시간",
+        "국카스텐 - 한잔의 추억"
+    ],
+    "팝": [
+        "The Weeknd - Blinding Lights",
+        "Dua Lipa - Levitating",
+        "Ed Sheeran - Shape of You"
+    ]
+}
+
+print("🎵 음악 추천 프로그램 🎵")
+print("장르 목록:", ", ".join(music_db.keys()))
+
+genre = input("좋아하는 장르 입력: ")
+
+if genre in music_db:
+    song = random.choice(music_db[genre])
+    print(f"\n추천 음악: {song}")
+else:
+    print("해당 장르가 없습니다.")
